@@ -26,6 +26,9 @@ This repository is intended to grow into a useful set of scripts for Linux maint
 │   │   ├── arch/
 │   │   │   ├── README.md
 │   │   │   └── arch-health-check.sh
+│   │   ├── debian/
+│   │   │   ├── README.md
+│   │   │   └── debian-health-check.sh
 │   │   ├── common/
 │   │   │   └── README.md
 │   │   └── README.md
@@ -42,7 +45,8 @@ This repository is intended to grow into a useful set of scripts for Linux maint
 │   └── yt-dlp-downloader.sh
 ├── docs/
 │   ├── README.md
-│   └── arch-health-check.md
+│   ├── arch-health-check.md
+│   └── debian-health-check.md
 └── examples/
     └── README.md
 ```
@@ -54,8 +58,9 @@ Existing scripts that predate this structure are currently preserved directly un
 | Script | Description | Status |
 | --- | --- | --- |
 | `scripts/linux/arch/arch-health-check.sh` | Safe, read-only Arch Linux health check script covering system information, active kernel modules status, official repository updates, AUR updates using `yay` or `paru`, orphan packages, disk usage, pacman cache size, failed systemd units, journal errors from current boot, and `fstrim.timer` status. | Available / Implemented |
+| `scripts/linux/debian/debian-health-check.sh` | Safe, read-only Ubuntu/Debian health check script covering system information, active kernel modules status, APT updates, reboot-required status, package health, disk usage, APT cache size, failed systemd units, journal errors from current boot, and `fstrim.timer` status. | Available / Implemented |
 
-`arch-health-check.sh` follows the repository safety principle: it reports health information and recommendations, but does not modify the system.
+Health check scripts follow the repository safety principle: they report health information and recommendations, but do not modify the system.
 
 ## Contributing
 
